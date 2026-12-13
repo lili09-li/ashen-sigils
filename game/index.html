@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Sigils — a roguelike deckbuilder</title>
+<meta name="description" content="Climb the ashen spire: draft sigil cards, read enemy intents, and face the Ashen Sovereign.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='82' font-size='82'%3E♨%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"><div class="ember-field"></div></div>
+<header id="hud" hidden>
+  <div class="hud-left">
+    <span class="logo">♨ ASHEN SIGILS</span>
+    <span class="hud-pill" id="hud-hp" title="Health"></span>
+    <span class="hud-pill gold" id="hud-gold" title="Gold"></span>
+    <span class="hud-pill" id="hud-floor" title="Floor"></span>
+  </div>
+  <div class="hud-right">
+    <span id="hud-relics"></span>
+    <button class="hud-btn" id="btn-deck" title="View your deck">🂠 Deck <b id="hud-deck-n">0</b></button>
+    <button class="hud-btn" id="btn-mute" title="Toggle sound (M)">♪</button>
+    <button class="hud-btn" id="btn-help" title="How to play">?</button>
+  </div>
+</header>
+<main id="stage"></main>
+<div id="modal" hidden><div id="modal-card"></div></div>
+<div id="toast" hidden></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
